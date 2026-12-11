@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: prefect_redis
-  version: "0.4.0"
+  version: "0.5.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/prefect_redis-${{ version }}.tar.gz
-  sha256: c88a7d29529edb10a6109ca423d1767dabe812b25ecfa415af009d4097ee0a17
+  sha256: 79bca6d914d852c286739c920cecc2cdcb7c9a82c525fe7e0599be9f9967651c
 
 build:
   number: 0
